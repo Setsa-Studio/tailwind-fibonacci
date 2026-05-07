@@ -1,0 +1,41 @@
+/*
+  tailwind-fibonacci — Tailwind v4 CSS import
+  ─────────────────────────────────────────────
+  Usage in your globals.css:
+    @import "tailwind-fibonacci/v4";
+
+  This injects the default Fibonacci spacing scale (12 steps, px units).
+  For configuration (steps, unit, semantic aliases), use the JS plugin with
+  Tailwind v3 or a custom @theme block.
+
+  Token reference:
+    Raw:      fib-1  fib-2  fib-3  fib-5  fib-8  fib-13  fib-21
+              fib-34  fib-55  fib-89  fib-144  fib-233
+    Semantic: fib-xs(5px)  fib-sm(8px)  fib-md(21px)  fib-lg(34px)
+              fib-xl(55px)  fib-2xl(89px)  fib-3xl(144px)
+*/
+
+@theme {
+    /* Raw Fibonacci sequence in px */
+    --spacing-fib-1:    1px;
+    --spacing-fib-2:    2px;
+    --spacing-fib-3:    3px;
+    --spacing-fib-5:    5px;
+    --spacing-fib-8:    8px;
+    --spacing-fib-13:   13px;
+    --spacing-fib-21:   21px;
+    --spacing-fib-34:   34px;
+    --spacing-fib-55:   55px;
+    --spacing-fib-89:   89px;
+    --spacing-fib-144:  144px;
+    --spacing-fib-233:  233px;
+
+    /* Semantic aliases — fib- prefix avoids max-w-* collisions */
+    --spacing-fib-xs:   5px;   /* tight inline   */
+    --spacing-fib-sm:   8px;   /* compact        */
+    --spacing-fib-md:   21px;  /* standard       */
+    --spacing-fib-lg:   34px;  /* generous       */
+    --spacing-fib-xl:   55px;  /* section        */
+    --spacing-fib-2xl:  89px;  /* major break    */
+    --spacing-fib-3xl:  144px; /* hero           */
+}

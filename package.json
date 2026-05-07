@@ -1,0 +1,33 @@
+{
+  "name": "tailwind-fibonacci",
+  "version": "0.1.0",
+  "description": "Fibonacci-sequence spacing scale for Tailwind CSS",
+  "keywords": [
+    "tailwind",
+    "tailwindcss",
+    "tailwind-plugin",
+    "fibonacci",
+    "golden-ratio",
+    "spacing",
+    "design-system"
+  ],
+  "homepage": "https://github.com/sabrinasettle/tailwind-fibonacci#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sabrinasettle/tailwind-fibonacci.git"
+  },
+  "license": "MIT",
+  "author": "Sabrina Settle",
+  "main": "src/index.js",
+  "types": "src/types.d.ts",
+  "exports": {
+    ".": "./src/index.js",
+    "./v4": "./src/v4/index.css"
+  },
+  "files": [
+    "src/"
+  ],
+  "peerDependencies": {
+    "tailwindcss": ">=3.0.0"
+  }
+}
